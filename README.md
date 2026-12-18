@@ -42,10 +42,6 @@ Built as a Practical Software Engineering capstone project at **Ort Braude Colle
    ```
 5. Start Apache and MySQL, then open `http://localhost/TrailFinder/` in your browser.
 
-## Screenshots
-
-*(Add screenshots to a `screenshots/` folder and link them here.)*
-
 ## Authors
 
 - **Hassan Kablawi** ([@QablawiH](https://github.com/QablawiH))
