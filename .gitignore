@@ -1,0 +1,8 @@
+includes/config.php
+uploads/reviews/
+trailfinder_backup_*.sql
+.env
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
